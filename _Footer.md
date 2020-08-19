@@ -1,0 +1,1 @@
+![](https://www.geeksforgeeks.org/wp-content/uploads/SQL.png)
